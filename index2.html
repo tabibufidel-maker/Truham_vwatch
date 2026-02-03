@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VWATCH - Your Ultimate Movie Destination</title>
+    
+    <link rel="stylesheet" href="/css/bootstrap.css">
+    
+    <style>
+        .navbar-brand {
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        .carousel-item img {
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .card {
+            border: none;
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        .card-img-top {
+            object-fit: cover;
+            border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .movie-title {
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Custom rainbow-ish background for the body */
+        .vibrant-bg {
+            background: linear-gradient(45deg, #f3f4f7 0%, #e8f0ff 100%);
+        }
+    </style>
+</head>
+
+<body class="vibrant-bg">
+    <div class="container-fluid p-0">
+        <!-- Nav bar -->
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top px-4 shadow-sm">
+            <a href="#" class="navbar-brand text-danger">VWATCH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarcollapse">
+                <div class="navbar-nav ms-auto">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="animations.html" class="nav-link">Animations</a>
+                    <a href="about.html" class="nav-link">Extras</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Carousel -->
+        <header class="container mt-4">
+            <div id="mycarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active text-center">
+                        <img src="/images/snowfall.jpeg" class="w-100" height="500px" alt="Snowfall">
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="/images/Deadpool (2016) by Tim Miller.jpeg" class="w-100" height="500px"
+                            alt="Deadpool">
+                    </div>
+                    <div class="carousel-item text-center">
+                        <img src="/images/avengers.jpeg" class="w-100" height="500px" alt="Avengers">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#mycarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon bg-danger rounded-circle p-3"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#mycarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon bg-danger rounded-circle p-3"></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Random Movies Collection -->
+        <section class="container mt-5">
+            <h2 class="fw-bold text-dark mb-4 text-center">Featured Movies For You</h2>
+
+            <div class="row">
+                <!-- Movie 1 - Blue Theme -->
+                <div class="col-md-3">
+                    <div class="card shadow-lg bg-primary text-white">
+                        <div class="card-header border-0 text-center"><b><i>CREED</i></b></div>
+                        <div class="card-body p-0">
+                            <img src="/images/❤ this movie.jpeg" alt="creed" width="100%" height="320px"
+                                class="card-img-top">
+                        </div>
+                        <div class="card-footer border-0 text-center">
+                            <button class="btn btn-light btn-sm fw-bold px-4 rounded-pill">WATCH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie 2 - Yellow Theme -->
+                <div class="col-md-3">
+                    <div class="card shadow-lg bg-warning text-dark">
+                        <div class="card-header border-0 text-center"><b><i>The Cage</i></b></div>
+                        <div class="card-body p-0">
+                            <img src="/images/the cage.jpeg" alt="the cage" width="100%" height="320px"
+                                class="card-img-top">
+                        </div>
+                        <div class="card-footer border-0 text-center">
+                            <button class="btn btn-dark btn-sm fw-bold px-4 rounded-pill">WATCH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie 3 - Green Theme -->
+                <div class="col-md-3">
+                    <div class="card shadow-lg bg-success text-white">
+                        <div class="card-header border-0 text-center"><b><i>The Maze Runner</i></b></div>
+                        <div class="card-body p-0">
+                            <img src="/images/Who Are You In The Maze Runner_.jpeg" alt="maze runner" width="100%"
+                                height="320px" class="card-img-top">
+                        </div>
+                        <div class="card-footer border-0 text-center">
+                            <button class="btn btn-light btn-sm fw-bold px-4 rounded-pill">WATCH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie 4 - Red Theme -->
+                <div class="col-md-3">
+                    <div class="card shadow-lg bg-danger text-white">
+                        <div class="card-header border-0 text-center"><b><i>The Walking Dead</i></b></div>
+                        <div class="card-body p-0">
+                            <img src="/images/walkingdead.jpeg" alt="walking dead" width="100%" height="320px"
+                                class="card-img-top">
+                        </div>
+                        <div class="card-footer border-0 text-center">
+                            <button class="btn btn-dark btn-sm fw-bold px-4 rounded-pill text-white">WATCH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie 5 - Cyan Theme -->
+                <div class="col-md-3">
+                    <div class="card shadow-lg bg-info text-white">
+                        <div class="card-header border-0 text-center"><b><i>VENOM</i></b></div>
+                        <div class="card-body p-0">
+                            <img src="/images/venom.jpeg" alt="venom" width="100%" height="320px" class="card-img-top">
+                        </div>
+                        <div class="card-footer border-0 text-center">
+                            <button class="btn btn-light btn-sm fw-bold px-4 rounded-pill">WATCH</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Movie 6 - Dark Theme -->
+                <div class="col-md-3">
+                    <div class="card shadow-lg bg-dark text-white border border-secondary">
+                        <div class="card-header border-0 text-center"><b><i>Deadpool</i></b></div>
+                        <div class="card-body p-0">
+                            <img src="/images/Deadpool (2016) by Tim Miller.jpeg" alt="deadpool" width="100%"
+                                height="320px" class="card-img-top">
+                        </div>
+                        <div class="card-footer border-0 text-center">
+                            <button class="btn btn-danger btn-sm fw-bold px-4 rounded-pill">WATCH</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <section>
+                <!-- Movie 7 - Dark Theme -->
+                <div class="col-md-3">
+                    <div class="card shadow-lg bg-dark text-white border border-secondary">
+                        <div class="card-header border-0 text-center"><b><i>Deadpool</i></b></div>
+                        <div class="card-body">
+                            <img src="/images/Ant-Man (2015).jpeg" alt="antman" width="100%" height="320px"
+                                class="card-img-top">
+                        </div>
+                        <div class="card-footer border-0 text-center">
+                            <button class="btn btn-danger btn-sm fw-bold px-4 rounded-pill">WATCH</button>
+                        </div>
+                    </div>
+                </div>
+    </div>
+      <!-- Movie 7 - Dark Theme -->
+            <div class="col-md-3">
+                <div class="card shadow-lg bg-dark text-white border border-secondary">
+                    <div class="card-header border-0 text-center"><b><i>Deadpool</i></b></div>
+                    <div class="card-body p-0">
+                        <img src="/images/Us.jpeg" alt="us" width="100%" height="320px"
+                            class="card-img-top">
+                    </div>
+                    <div class="card-footer border-0 text-center">
+                        <button class="btn btn-danger btn-sm fw-bold px-4 rounded-pill">WATCH</button>
+                    </div>
+                </div>
+            </div>
+    </div>
+
+  
+
+    
+
+
+</section>
+
+    <!-- Footer/Contact Section -->
+    <section class="row bg-dark text-white p-5 mt-5 mx-0">
+        <div class="col-md-4 mb-4">
+            <h4 class="text-danger fw-bold">About Us</h4>
+            <p class="small text-secondary">VWATCH is your colorful destination for entertainment. We mix high-energy
+                design with the movies you love most.</p>
+        </div>
+        <div class="col-md-4 mb-4">
+            <h4 class="text-danger fw-bold">Contact Us</h4>
+            <form>
+                <input type="email" placeholder="Your Email"
+                    class="form-control mb-2 bg-secondary border-0 text-white placeholder-light">
+                <textarea placeholder="Your Feedback" class="form-control mb-2 bg-secondary border-0 text-white"
+                    rows="3"></textarea>
+                <button type="submit" class="btn btn-danger w-100">Send Message</button>
+            </form>
+        </div>
+        <div class="col-md-4 text-center">
+            <h4 class="text-danger fw-bold">Stay Connected</h4>
+            <div class="my-3">
+                <a href="#" class="mx-2"><img src="images/fb.png" alt="fb" width="35" class="rounded-circle"></a>
+                <a href="#" class="mx-2"><img src="images/in.png" alt="insta" width="35" class="rounded-circle"></a>
+                <a href="#" class="mx-2"><img src="images/x.png" alt="x" width="35" class="rounded-circle"></a>
+            </div>
+            <p class="small text-secondary">Streaming to 1M+ colorful lives.</p>
+        </div>
+    </section>
+
+    <footer class="bg-black text-secondary text-center p-3">
+        <h6 class="mb-0 small">Developed by Fidel &copy; 2026. All rights reserved</h6>
+    </footer>
+    </div>
+
+    <!-- Using your local JS -->
+    <script src="js/bootstrap.js"></script>
+</body>
+
+</html>

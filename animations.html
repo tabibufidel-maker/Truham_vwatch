@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VWATCH - Your Ultimate Movie Destination</title>
+
+    <link rel="stylesheet" href="/css/bootstrap.css">
+
+    <style>
+        .navbar-brand {
+            font-weight: 900;
+            letter-spacing: 2px;
+        }
+
+        .carousel-item img {
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .card {
+            border: none;
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        .card-img-top {
+            object-fit: cover;
+            border-bottom: 3px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .movie-title {
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Custom rainbow-ish background for the body */
+        .vibrant-bg {
+            background: linear-gradient(45deg, #f3f4f7 0%, #e8f0ff 100%);
+        }
+    </style>
+</head>
+
+<body class="vibrant-bg">
+    <div class="container-fluid p-0">
+        <!-- Nav bar -->
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top px-4 shadow-sm">
+            <a href="#" class="navbar-brand text-danger">VWATCH</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarcollapse">
+                <div class="navbar-nav ms-auto">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="animations.html" class="nav-link">Animations</a>
+                    <a href="about.html" class="nav-link">Extras</a>
+                </div>
+            </div>
+        </nav>
